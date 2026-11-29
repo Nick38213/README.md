@@ -9,5 +9,3 @@ Building low-overhead telemetry engines, defensive AI workflows, and edge diagno
 #### Active Projects
 - **NickiNFO:** Lightweight hardware & frame-time telemetry engine with structured AI bottleneck diagnostics.
 - **NickSR:** Low-overhead frame upscaling and real-time performance monitoring for integrated GPUs.
--
-- https://img.shields.io/badge/build-passing-brightgreen?style=for-the-badge
